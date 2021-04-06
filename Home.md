@@ -4,7 +4,7 @@ Welcome to the GemmaCakes wiki!
 
 This application was built with my niece in mind, who loves to bake and would like to sell her cakes online one day.
 
-# Architecture
+# Clean Architecture
 
 ## Design Principles
 * Dependency Inversion
